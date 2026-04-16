@@ -1,0 +1,36 @@
+<svg width="720" height="820" viewBox="0 0 720 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="820" rx="48" fill="url(#paint0_linear_1_2)"/>
+  <circle cx="558" cy="116" r="84" fill="white" fill-opacity="0.14"/>
+  <circle cx="144" cy="156" r="48" fill="white" fill-opacity="0.12"/>
+  <rect x="54" y="158" width="612" height="548" rx="36" fill="white" fill-opacity="0.12"/>
+  <rect x="94" y="224" width="530" height="416" rx="28" fill="#F8F3FF"/>
+  <rect x="138" y="272" width="440" height="20" rx="10" fill="#CDB5FF"/>
+  <rect x="138" y="316" width="156" height="210" rx="20" fill="#E4D8FF"/>
+  <rect x="314" y="316" width="112" height="210" rx="20" fill="#EDE4FF"/>
+  <rect x="446" y="316" width="132" height="210" rx="20" fill="#D8C0FF"/>
+  <rect x="128" y="564" width="474" height="40" rx="20" fill="#C7A8FF"/>
+  <path d="M285 530C285 466.487 336.487 415 400 415H416C479.513 415 531 466.487 531 530V562H285V530Z" fill="#7C3AED"/>
+  <circle cx="408" cy="344" r="66" fill="#1F1633"/>
+  <path d="M360 356C360 323.294 386.294 297 419 297H429C461.706 297 488 323.294 488 356V388H360V356Z" fill="#1F1633"/>
+  <rect x="374" y="394" width="90" height="108" rx="26" fill="#FFCCAA"/>
+  <path d="M405.5 387C442.779 387 473 356.779 473 319.5C473 282.221 442.779 252 405.5 252C368.221 252 338 282.221 338 319.5C338 356.779 368.221 387 405.5 387Z" fill="#FFCCAA"/>
+  <path d="M339 323C339 285.997 368.997 256 406 256H409C446.003 256 476 285.997 476 323V331H339V323Z" fill="#120C24"/>
+  <path d="M325 562C325 503.458 372.458 456 431 456H438C496.542 456 544 503.458 544 562V572H325V562Z" fill="#A855F7"/>
+  <path d="M189 549C189 496.533 231.533 454 284 454H289C341.467 454 384 496.533 384 549V572H189V549Z" fill="#432B68"/>
+  <circle cx="286" cy="372" r="56" fill="#F6C7A5"/>
+  <path d="M232 376C232 345.072 257.072 320 288 320H290C320.928 320 346 345.072 346 376V387H232V376Z" fill="#2C1A45"/>
+  <rect x="244" y="425" width="82" height="100" rx="22" fill="#F6C7A5"/>
+  <path d="M203 565C203 518.608 240.608 481 287 481C333.392 481 371 518.608 371 565V572H203V565Z" fill="#6D28D9"/>
+  <rect x="140" y="518" width="430" height="86" rx="28" fill="#2D1B46"/>
+  <rect x="164" y="536" width="174" height="18" rx="9" fill="#F2E8FF"/>
+  <rect x="164" y="568" width="112" height="14" rx="7" fill="#C6A6FF"/>
+  <rect x="370" y="534" width="164" height="46" rx="18" fill="#8B5CF6"/>
+  <path d="M514 572C514 572 542.449 548.743 560 529C576.892 509.997 604 470 604 470" stroke="#F8F3FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M587 450L607 470L581 480" stroke="#F8F3FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="48" y1="30" x2="666" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+</svg>
