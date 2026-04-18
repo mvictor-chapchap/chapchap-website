@@ -135,25 +135,23 @@ function HeroSection() {
 
 function CredibilitySection() {
   return (
-    <section className="credibility-strip">
-      <div className="container credibility-layout">
-        <div className="trust-copy">
-          <p className="eyebrow">Built with growth in mind</p>
-          <h2>Momentum that feels real from the first screen.</h2>
-        </div>
-        <div className="credibility-content">
-          <div className="credibility-stats" aria-label="Business growth placeholders">
-            {landingContent.stats.slice(0, 2).map((stat, index) => (
-              <CountStatCard key={stat.label} stat={stat} index={index + 10} compact />
-            ))}
-          </div>
-          <div className="partner-row" aria-label="Partners">
-            {landingContent.partners.map((partner) => (
-              <span key={partner} className="partner-pill">
-                {partner}
-              </span>
-            ))}
-          </div>
+    <section className="section" id="partners">
+      <div className="container">
+        <SectionHeading
+          eyebrow="Our partners"
+          title="Built alongside the platforms powering modern business."
+          description="CHAP CHAP connects product, payments, and distribution in a way that creates confidence for investors and a smoother experience for final consumers."
+        />
+        <div className="card-grid card-grid-three partner-card-row" aria-label="Partners">
+          {landingContent.partners.map((partner) => (
+            <AnimatedBlock key={partner.name} className="partner-card" delay={90}>
+              <span className={`partner-mark partner-mark-${partner.slug}`}>{partner.short}</span>
+              <div>
+                <strong>{partner.name}</strong>
+                <p>{partner.tagline}</p>
+              </div>
+            </AnimatedBlock>
+          ))}
         </div>
       </div>
     </section>
@@ -166,7 +164,7 @@ function WhySection() {
       <div className="container">
         <SectionHeading
           eyebrow="Why CHAP CHAP"
-          title="What shop owners gain when everything is finally in one place."
+          title="Everything in one place."
           description="The page should hook visitors with outcomes, not just features, so the story here stays focused on speed, clarity, control, and confidence."
         />
         <div className="card-grid card-grid-three">
@@ -189,7 +187,7 @@ function FeaturesSection() {
       <div className="container">
         <SectionHeading
           eyebrow="Core product"
-          title="The tools a busy business needs today."
+          title="Built for busy businesses."
           description="CHAP CHAP is positioned as the single app that keeps daily shop activity visible and easy to act on."
         />
         <div className="feature-grid">
@@ -212,7 +210,7 @@ function HowItWorksSection() {
       <div className="container">
         <SectionHeading
           eyebrow="How it works"
-          title="From sign-up to first sale in a few guided steps."
+          title="Get started fast."
           description="This section keeps the story practical and removes fear from the onboarding journey."
         />
         <div className="steps-grid">
@@ -237,7 +235,7 @@ function ShowcaseSection() {
       <div className="container">
         <SectionHeading
           eyebrow="Product in action"
-          title="Show the app first, because the product should do the selling."
+          title="See CHAP CHAP in action."
           description="The screenshots you shared are now baked into a swipeable-feeling showcase with strong captions and quick scanning."
         />
         <div className="showcase-grid">
@@ -266,7 +264,7 @@ function AccessSection() {
         <div>
           <SectionHeading
             eyebrow="Get the application"
-            title="Mobile application and web application, ready for merchants and agents."
+            title="Use it on mobile or web."
             description="This section explains who uses what, keeps the choices simple, and gives visitors immediate next steps."
           />
         </div>
@@ -292,7 +290,7 @@ function PricingSection() {
       <div className="container">
         <SectionHeading
           eyebrow="Pricing"
-          title="Start free now, upgrade when the business is ready."
+          title="Start free. Upgrade later."
           description="The structure supports real pricing later, while still making the growth path obvious today."
         />
         <div className="pricing-grid">

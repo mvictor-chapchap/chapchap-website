@@ -22,7 +22,7 @@ export const landingContent = {
   },
   hero: {
     eyebrow: "Built for fast-moving shops and agents",
-    title: "Run your shop faster, record every move, and grow with confidence.",
+    title: "Run your shop faster.",
     description:
       "CHAP CHAP brings sales, purchases, expenses, credit, and activity tracking into one simple experience for busy merchants.",
     primaryCta: "Download App",
@@ -51,7 +51,26 @@ export const landingContent = {
       placeholder: true,
     },
   ],
-  partners: ["MTN", "Airtel", "Interswitch"],
+  partners: [
+    {
+      name: "Interswitch",
+      short: "IS",
+      slug: "interswitch",
+      tagline: "Payments and transaction infrastructure",
+    },
+    {
+      name: "MTN",
+      short: "MTN",
+      slug: "mtn",
+      tagline: "Mobile money and telecom reach",
+    },
+    {
+      name: "Airtel",
+      short: "ATL",
+      slug: "airtel",
+      tagline: "Connectivity and merchant access",
+    },
+  ],
   gains: [
     {
       title: "Sell quickly without losing track",

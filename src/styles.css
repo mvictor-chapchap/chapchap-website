@@ -231,8 +231,8 @@ textarea {
 }
 
 .hero-copy h1 {
-  font-size: clamp(2.9rem, 6vw, 5.5rem);
-  max-width: 11ch;
+  font-size: clamp(2.45rem, 5.1vw, 4.8rem);
+  max-width: 10ch;
 }
 
 .eyebrow {
@@ -422,60 +422,58 @@ textarea {
   animation: floatCard 6s ease-in-out infinite reverse;
 }
 
-.credibility-strip {
-  padding: 12px 0 0;
+.partner-card-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.credibility-layout {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 18px;
-  align-items: center;
-  padding: 20px 26px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.74);
-  backdrop-filter: blur(18px);
-}
-
-.trust-copy h2 {
-  font-size: clamp(1.75rem, 4vw, 2.6rem);
-}
-
-.partner-row {
+.partner-card {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 10px;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(123, 67, 240, 0.12);
+  box-shadow: 0 18px 40px rgba(74, 31, 150, 0.1);
 }
 
-.credibility-content,
-.credibility-stats {
-  display: grid;
-  gap: 12px;
+.partner-card strong {
+  display: block;
+  font-size: 1rem;
 }
 
-.credibility-content {
-  justify-items: end;
+.partner-card p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
 }
 
-.credibility-stats {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: min(100%, 430px);
-}
-
-.partner-pill {
+.partner-mark {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 108px;
-  padding: 14px 18px;
-  border-radius: 999px;
-  background: white;
-  border: 1px solid rgba(123, 67, 240, 0.12);
-  color: var(--primary-deep);
-  font-weight: 800;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: white;
 }
+
+.partner-mark-interswitch {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.partner-mark-mtn {
+  background: linear-gradient(135deg, #f4c400, #ff9f1a);
+  color: #302100;
+}
+
+.partner-mark-airtel {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
 
 .section {
   padding: 92px 0;
@@ -882,7 +880,6 @@ button:focus-visible {
   .access-layout,
   .contact-layout,
   .split-highlight,
-  .credibility-layout,
   .footer-layout {
     grid-template-columns: 1fr;
   }
@@ -898,12 +895,12 @@ button:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .credibility-content {
-    justify-items: stretch;
+  .partner-card-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .partner-row {
-    justify-content: flex-start;
+  .audience-points {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -946,11 +943,6 @@ button:focus-visible {
   .showcase-grid,
   .pricing-grid {
     grid-template-columns: 1fr;
-  }
-
-  .credibility-stats {
-    grid-template-columns: 1fr;
-    width: 100%;
   }
 
   .hero-visual-frame {
